@@ -1,5 +1,7 @@
 # ISG Simülasyonu - TÜBİTAK Projesi
 
+Türkiye'de İş Sağlığı ve Güvenliği (İSG) uzmanı olarak, maden ve endüstri tesislerindeki tehlikeleri denetlediğimiz, first-person bir eğitim simülasyonu.
+
 ## Proje Hakkında
 Bu proje, Türkiye Sanayi ve Maden Endüstrisi'nde yaşanan kazalar ve riskler/tehlikeler hakkında oyuncuları eğitmek, gözden kaçan en ufak bir risk öğesinin bile nelere mal olabileceğini göstermek amacıyla geliştirilen bir eğitim simülasyonudur.
 
@@ -18,3 +20,4 @@ Biz bir **İş Sağlığı ve Güvenliği (İSG) uzmanıyız**. Görevimiz, fark
 
 ---
 *Bu proje TÜBİTAK yarışması için geliştirilmektedir.*
+
